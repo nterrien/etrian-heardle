@@ -1117,7 +1117,7 @@ var musicNameList = [
     {
         id: 153,
         name: "Cityscape: The Beautifully Noble Land",
-        help: "Lagaard Archduke Palace",
+        help: "Duke's Palace",
         game: "Etrian Odyssey 2 Untold: The Fafnir Knight",
         unofficial: "Town: Beautiful and Sublime Lands"
     },
